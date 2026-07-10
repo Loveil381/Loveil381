@@ -1,53 +1,38 @@
-<svg width="900" height="30" viewBox="0 0 900 30" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ruler divider">
+<svg width="900" height="30" viewBox="0 0 900 30" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="sakura divider">
   <style><![CDATA[
     .bloom {
-      transform-box: fill-box;
-      transform-origin: center;
+      transform-box: fill-box; transform-origin: center;
       animation: sway 6s ease-in-out infinite;
     }
+    .dotline { animation: slide 2.8s linear infinite; }
     @keyframes sway {
       0%,100% { transform: rotate(-12deg) scale(1); }
       50%     { transform: rotate(12deg) scale(1.12); }
     }
+    @keyframes slide { to { transform: translateX(16px); } }
   ]]></style>
   <defs>
-    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0"   stop-color="#D9A94E" stop-opacity="0"/>
-      <stop offset=".12" stop-color="#D9A94E" stop-opacity=".75"/>
-      <stop offset=".88" stop-color="#D9A94E" stop-opacity=".75"/>
-      <stop offset="1"   stop-color="#D9A94E" stop-opacity="0"/>
-    </linearGradient>
     <path id="p" d="M0 -7 C 4.6 -3.8 5 2.3 0 7 C -5 2.3 -4.6 -3.8 0 -7 Z"/>
+    <clipPath id="lc"><rect x="14" y="12" width="404" height="12"/></clipPath>
+    <clipPath id="rc"><rect x="482" y="12" width="404" height="12"/></clipPath>
   </defs>
 
-  <rect x="10" y="20" width="415" height="1.4" fill="url(#rule)"/>
-  <rect x="475" y="20" width="415" height="1.4" fill="url(#rule)"/>
-
-  <g fill="#D9A94E" opacity=".9">
-    <rect x="105" y="12" width="1.5" height="8"/>
-    <rect x="145" y="15" width="1.2" height="5"/>
-    <rect x="185" y="15" width="1.2" height="5"/>
-    <rect x="225" y="12" width="1.5" height="8"/>
-    <rect x="265" y="15" width="1.2" height="5"/>
-    <rect x="305" y="15" width="1.2" height="5"/>
-    <rect x="345" y="12" width="1.5" height="8"/>
-    <rect x="385" y="15" width="1.2" height="5"/>
-    <rect x="513" y="15" width="1.2" height="5"/>
-    <rect x="553" y="12" width="1.5" height="8"/>
-    <rect x="593" y="15" width="1.2" height="5"/>
-    <rect x="633" y="15" width="1.2" height="5"/>
-    <rect x="673" y="12" width="1.5" height="8"/>
-    <rect x="713" y="15" width="1.2" height="5"/>
-    <rect x="753" y="15" width="1.2" height="5"/>
-    <rect x="793" y="12" width="1.5" height="8"/>
+  <g clip-path="url(#lc)">
+    <line class="dotline" x1="-8" y1="18" x2="430" y2="18" stroke="#EE7A9B" stroke-width="4" stroke-dasharray="0.1 16" stroke-linecap="round"/>
+  </g>
+  <g clip-path="url(#rc)">
+    <line class="dotline" x1="474" y1="18" x2="902" y2="18" stroke="#EE7A9B" stroke-width="4" stroke-dasharray="0.1 16" stroke-linecap="round"/>
   </g>
 
-  <g transform="translate(450,18)">
+  <circle cx="432" cy="18" r="2.2" fill="#EFB84C"/>
+  <circle cx="468" cy="18" r="2.2" fill="#EFB84C"/>
+
+  <g transform="translate(450,17)">
     <g class="bloom">
-      <use href="#p" fill="#F7A8C4" transform="rotate(0)"/>
-      <use href="#p" fill="#E8709C" opacity=".85" transform="rotate(72) translate(0,-1)" />
-      <use href="#p" fill="#FBD0E0" opacity=".85" transform="rotate(-72) translate(0,-1)"/>
-      <circle r="1.8" fill="#D9A94E"/>
+      <use href="#p" fill="#EE7A9B"/>
+      <use href="#p" fill="#E8557F" opacity=".9" transform="rotate(72) translate(0,-1)"/>
+      <use href="#p" fill="#F4A3BD" opacity=".9" transform="rotate(-72) translate(0,-1)"/>
+      <circle r="1.8" fill="#EFB84C"/>
     </g>
   </g>
 </svg>
