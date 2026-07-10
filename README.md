@@ -1,32 +1,30 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:0D0B14,50:C84B7C,100:D4A853&height=220&section=header&text=Unflight&fontSize=72&fontColor=E6E0EE&fontAlignY=35&desc=落英易散，停留不过刹那&descSize=16&descColor=CBC2DD&descAlignY=55&animation=fadeIn)
+<img src="assets/header.svg" width="100%" alt="Unflight — 落英易散，停留不过刹那" />
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Noto+Serif+SC&size=19&duration=3200&pause=900&color=F7A8C4&center=true&vCenter=true&repeat=true&width=520&height=34&lines=%E8%90%BD%E8%8B%B1%E6%98%93%E6%95%A3%2C%E5%81%9C%E7%95%99%E4%B8%8D%E8%BF%87%E5%88%B9%E9%82%A3;%E6%B8%B8%E6%88%8F%E7%9A%84%E8%A7%84%E5%88%99%2C%E6%88%91%E6%9D%A5%E8%A3%81%E5%AE%9A;Developer%20%26%20Tool%20Builder;%E5%AE%8C%E7%BB%93%2C%E6%92%92%E8%8A%B1~)](https://github.com/cantascendia)
 
 <br>
 
-*Petals fall easy. Stay but a moment.*
-
-<br>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1500&color=C84B7C&center=true&vCenter=true&repeat=true&width=380&height=28&lines=Developer+%26+Tool+Builder)](https://github.com/cantascendia)
-
-<br>
-
-[![](https://img.shields.io/badge/-TypeScript-C84B7C?style=flat-square&logo=typescript&logoColor=white)](#)
-[![](https://img.shields.io/badge/-Python-C84B7C?style=flat-square&logo=python&logoColor=white)](#)
-[![](https://img.shields.io/badge/-C%23-C84B7C?style=flat-square&logo=dotnet&logoColor=white)](#)
-[![](https://img.shields.io/badge/-Dart-C84B7C?style=flat-square&logo=dart&logoColor=white)](#)
-[![](https://img.shields.io/badge/-Astro-D4A853?style=flat-square&logo=astro&logoColor=white)](#)
-[![](https://img.shields.io/badge/-React-D4A853?style=flat-square&logo=react&logoColor=white)](#)
-[![](https://img.shields.io/badge/-Flutter-D4A853?style=flat-square&logo=flutter&logoColor=white)](#)
-[![](https://img.shields.io/badge/-Lua-958DA5?style=flat-square&logo=lua&logoColor=white)](#)
-[![](https://img.shields.io/badge/-Kotlin-958DA5?style=flat-square&logo=kotlin&logoColor=white)](#)
+[![](https://img.shields.io/badge/-TypeScript-D93A52?style=flat-square&logo=typescript&logoColor=white)](#)
+[![](https://img.shields.io/badge/-Python-D93A52?style=flat-square&logo=python&logoColor=white)](#)
+[![](https://img.shields.io/badge/-C%23-D93A52?style=flat-square&logo=dotnet&logoColor=white)](#)
+[![](https://img.shields.io/badge/-Dart-D93A52?style=flat-square&logo=dart&logoColor=white)](#)
+[![](https://img.shields.io/badge/-Astro-D9A94E?style=flat-square&logo=astro&logoColor=white)](#)
+[![](https://img.shields.io/badge/-React-D9A94E?style=flat-square&logo=react&logoColor=white)](#)
+[![](https://img.shields.io/badge/-Flutter-D9A94E?style=flat-square&logo=flutter&logoColor=white)](#)
+[![](https://img.shields.io/badge/-Lua-E8709C?style=flat-square&logo=lua&logoColor=white)](#)
+[![](https://img.shields.io/badge/-Kotlin-E8709C?style=flat-square&logo=kotlin&logoColor=white)](#)
 
 </div>
 
 <br>
 
-## Featured Projects
+<div align="center">
+<img src="assets/divider.svg" width="88%" alt="" />
+</div>
+
+## 🌸 Featured Projects
 
 <table>
 <tr>
@@ -85,20 +83,34 @@ Smart rotation advisor for WoW 12.0 Midnight. Fuses Blizzard APL with decision-t
 </tr>
 </table>
 
-<br>
+<div align="center">
+<img src="assets/divider.svg" width="88%" alt="" />
+</div>
+
+## 📏 Stats — <sub><i>「游戏的规则，我来裁定」</i></sub>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=cantascendia&show_icons=true&hide_border=true&bg_color=0D0B14&title_color=C84B7C&icon_color=D4A853&text_color=CBC2DD&ring_color=C84B7C" height="170" />
+<img src="https://github-readme-stats.vercel.app/api?username=cantascendia&show_icons=true&hide_border=true&bg_color=40,10131F,1C2138,3A1E33&title_color=F7A8C4&icon_color=D9A94E&text_color=E9E4DC&ring_color=D93A52&border_radius=10&rank_icon=github" height="170" alt="GitHub stats" />
 &nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cantascendia&layout=compact&hide_border=true&bg_color=0D0B14&title_color=C84B7C&text_color=CBC2DD&langs_count=8" height="170" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cantascendia&layout=compact&hide_border=true&bg_color=40,10131F,1C2138,3A1E33&title_color=F7A8C4&text_color=E9E4DC&langs_count=8&border_radius=10" height="170" alt="Top languages" />
 
 <br><br>
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=cantascendia&theme=dark&hide_border=true&background=0D0B14&ring=C84B7C&fire=D4A853&currStreakLabel=D4A853&sideLabels=CBC2DD&currStreakNum=E6E0EE&sideNums=E6E0EE&dates=958DA5)](https://github.com/cantascendia)
+[![GitHub Streak](https://streak-stats.demolab.com?user=cantascendia&hide_border=true&background=45,10131F,1C2138&ring=D93A52&fire=F2C94C&currStreakLabel=D9A94E&sideLabels=F7A8C4&currStreakNum=F6F3EE&sideNums=F6F3EE&dates=8E95B5&border_radius=10)](https://github.com/cantascendia)
+
+<br>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=cantascendia&bg_color=10131F&color=F7A8C4&line=D93A52&point=F2C94C&area=true&hide_border=true&radius=12&height=300&custom_title=Blade%20Trace%20%C2%B7%20Contribution%20Activity" width="94%" alt="Contribution graph" />
 
 </div>
 
 <br>
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:D4A853,50:C84B7C,100:0D0B14&height=100&section=footer)
+<div align="center">
+
+> <i>「绯英，绯英……就像美丽的事物尽情绽放的时刻，<br>即便转瞬即逝，也能成为心底的永恒。」</i>
+
+<img src="assets/footer.svg" width="100%" alt="完结，撒花～" />
+
+</div>

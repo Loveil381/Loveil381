@@ -1,0 +1,48 @@
+<svg width="960" height="150" viewBox="0 0 960 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="完结，撒花~">
+  <style><![CDATA[
+    .w1 { animation: drift 26s linear infinite; }
+    .w2 { animation: drift 18s linear infinite reverse; }
+    .w3 { animation: drift 12s linear infinite; }
+    .fin { opacity: 0; animation: rise 1.4s ease-out .4s forwards; }
+    .fp {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: floatUp 9s ease-in-out infinite;
+    }
+    .f2 { animation-delay: -3s; }
+    .f3 { animation-delay: -6s; }
+    @keyframes drift { to { transform: translateX(-480px); } }
+    @keyframes rise {
+      from { opacity:0; transform: translateY(12px); }
+      to   { opacity:1; transform: translateY(0); }
+    }
+    @keyframes floatUp {
+      0%   { transform: translateY(30px) rotate(0deg); opacity:0; }
+      15%  { opacity:.9; }
+      80%  { opacity:.6; }
+      100% { transform: translateY(-95px) rotate(300deg); opacity:0; }
+    }
+  ]]></style>
+  <defs>
+    <path id="wave" d="M0 40 Q 120 8 240 40 T 480 40 T 720 40 T 960 40 T 1200 40 T 1440 40 V 160 H 0 Z"/>
+    <path id="fpetal" d="M0 -7 C 4.6 -3.8 5 2.3 0 7 C -5 2.3 -4.6 -3.8 0 -7 Z"/>
+    <linearGradient id="deep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1C2138"/>
+      <stop offset="1" stop-color="#10131F"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(0,16)"><use href="#wave" class="w1" fill="#E8709C" opacity=".22"/></g>
+  <g transform="translate(0,32)"><use href="#wave" class="w2" fill="#C22440" opacity=".38"/></g>
+  <g transform="translate(0,50)"><use href="#wave" class="w3" fill="url(#deep)"/></g>
+
+  <g transform="translate(150,122)"><use href="#fpetal" class="fp" fill="#F7A8C4"/></g>
+  <g transform="translate(320,128) scale(.8)"><use href="#fpetal" class="fp f2" fill="#FBD0E0"/></g>
+  <g transform="translate(662,124) scale(1.1)"><use href="#fpetal" class="fp f3" fill="#E8709C"/></g>
+  <g transform="translate(815,128) scale(.75)"><use href="#fpetal" class="fp f2" fill="#F7A8C4"/></g>
+
+  <g class="fin">
+    <text x="480" y="114" text-anchor="middle" font-family="'Noto Serif SC','Source Han Serif SC','SimSun',serif" font-size="17" letter-spacing="6" fill="#FBD0E0">完结，撒花～</text>
+    <text x="480" y="140" text-anchor="middle" font-family="'Cascadia Code',Consolas,monospace" font-size="10.5" letter-spacing="1" fill="#8E95B5">github.com/cantascendia · powered by a ruler blade 📏</text>
+  </g>
+</svg>
